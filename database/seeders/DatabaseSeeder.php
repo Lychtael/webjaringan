@@ -21,5 +21,23 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+        \App\Models\Post::create([
+            'title' => 'Cara Setup VLAN di Switch Layer 3 buat Pemula',
+            'slug' => 'cara-setup-vlan-l3',
+            'type' => 'article',
+            'status' => 'evergreen',
+            'content' => 'Ini adalah konten artikel tentang VLAN...',
+            'user_id' => 1, // Pastikan sudah ada user ID 1
+        ]);
+        
+        \App\Models\Post::create([
+            'title' => 'Review Router Murah buat OpenWRT',
+            'slug' => 'review-router-openwrt',
+            'type' => 'video',
+            'status' => 'sapling',
+            'embed_url' => 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+            'content' => 'Penjelasan singkat video review.',
+            'user_id' => 1,
+        ]);
     }
 }
